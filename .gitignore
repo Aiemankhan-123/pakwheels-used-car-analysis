@@ -1,0 +1,14 @@
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# Ignore the previously created empty repository
+pakwheels-used-car-analysis/
+
+# Ignore environment files
+.env
+Notebooks/pakwheel.db
